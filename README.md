@@ -1,5 +1,11 @@
 # 🏎️ Car Knowledge Quiz – Porsche 911 GT3 RS
 
+
+
+https://github.com/user-attachments/assets/0b94c030-0fe4-4d93-8faa-8b53ec9e69de
+
+
+
 A mobile quiz app built with **React Native** and **Expo** that tests how well you know Porsche's track-focused sports car, the **911 GT3 RS**.
 
 Each question shows an image and a dropdown of possible answers. After answering all six questions, tap **Submit Answers** to see your score.
